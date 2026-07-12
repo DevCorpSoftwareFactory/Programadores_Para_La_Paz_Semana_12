@@ -1,0 +1,64 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           FLUJO DEL SISTEMA - TAREA SEMANA 12                 ║
+║           Programadores Por La Paz                            ║
+║           Reto Final: Petición en 3 Clics                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━ 🔄 FLUJO: PETICIÓN EN 3 CLICS ━━━━
+
+┌─────────────────────────────────────────────────────────────┐
+│  PASO 1: CREAR UNA CAUSA                                    │
+├─────────────────────────────────────────────────────────────┤
+│  → Un ciudadano ingresa a la plataforma                     │
+│  → Completa un formulario con título y descripción          │
+│  → La causa se registra en la base de datos                 │
+│  → Se muestra un mensaje de confirmación                    │
+└─────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────┐
+│  PASO 2: REGISTRAR LA CAUSA EN LA BASE DE DATOS             │
+├─────────────────────────────────────────────────────────────┤
+│  → La plataforma guarda: id, título, descripción, fecha     │
+│  → La causa queda visible para otros usuarios               │
+│  → Se activa la posibilidad de recibir apoyos               │
+└─────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────┐
+│  PASO 3: APOYAR LA CAUSA                                    │
+├─────────────────────────────────────────────────────────────┤
+│  → Otros ciudadanos consultan las causas disponibles        │
+│  → Hacen clic en "Apoyar" la causa que desean respaldar     │
+│  → El sistema registra el apoyo con nombre y fecha          │
+└─────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────┐
+│  PASO 4: CONTAR LOS APOYOS                                  │
+├─────────────────────────────────────────────────────────────┤
+│  → El sistema cuenta automáticamente los apoyos             │
+│  → Se muestra el contador actualizado en la interfaz        │
+│  → La comunidad puede ver el nivel de respaldo              │
+└─────────────────────────────────────────────────────────────┘
+                          ↓
+┌─────────────────────────────────────────────────────────────┐
+│  PASO 5: GENERAR DOCUMENTO PDF                              │
+├─────────────────────────────────────────────────────────────┤
+│  → El sistema genera un PDF con los datos de la causa       │
+│  → Incluye: título, descripción, cantidad de apoyos         │
+│  → El documento puede ser descargado o compartido           │
+│  → Sirve como evidencia formal de la petición               │
+└─────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 RESUMEN DEL FLUJO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Ciudadano crea causa → Base de datos la almacena →
+  Otros ciudadanos apoyan → Sistema cuenta apoyos →
+  Se genera documento PDF con la petición
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 12 - Julio 2026
+═════════════════════════════════════════════════════════════════

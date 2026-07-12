@@ -1,0 +1,58 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           AUTOMATIZACIÓN - TAREA SEMANA 12                    ║
+║           Programadores Por La Paz                            ║
+║           Reto Final: Petición en 3 Clics                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ FLUJO DE AUTOMATIZACIÓN: n8n + Telegram
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¿Qué evento activa la automatización?
+    → Una nueva causa es registrada en la plataforma.
+    → Cuando un ciudadano crea una causa mediante el
+      formulario, se activa automáticamente la notificación.
+
+¿Qué mensaje se envía a Telegram?
+    → "Nueva causa creada en la plataforma."
+    → Este mensaje es breve, informativo y no contiene datos
+      personales del ciudadano que creó la causa.
+
+¿Qué información NO debe enviarse por seguridad?
+    → Cédulas o documentos de identidad
+    → Teléfonos de contacto
+    → Direcciones de residencia
+    → Comentarios sensibles o datos personales
+    → Cualquier información que pueda identificar a una persona
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 ESTRUCTURA DEL FLUJO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
+│  NUEVA CAUSA    │ ──→ │   PROCESAR EN   │ ──→ │  ENVIAR A      │
+│  (Formulario)   │     │      n8n        │     │  TELEGRAM      │
+└─────────────────┘     └─────────────────┘     └─────────────────┘
+                              │
+                              ↓
+                        ┌─────────────────┐
+                        │  FILTRAR DATOS  │
+                        │  SENSIBLES      │
+                        └─────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 CONSIDERACIONES DE SEGURIDAD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ Nunca enviar datos personales por canales automáticos
+  ✓ Usar mensajes genéricos que alerten sin exponer
+  ✓ Revisar la configuración de n8n antes de activar
+  ✓ Mantener tokens fuera de archivos públicos
+  ✓ Monitorear los mensajes enviados
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 12 - Julio 2026
+═════════════════════════════════════════════════════════════════

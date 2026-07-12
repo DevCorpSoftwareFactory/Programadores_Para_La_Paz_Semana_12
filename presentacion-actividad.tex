@@ -1,0 +1,216 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+
+% Colores personalizados
+\definecolor{azulgit}{RGB}{24,80,50}
+\definecolor{grisclaro}{RGB}{245,245,245}
+
+% Configuración de hipervínculos
+\hypersetup{
+    colorlinks=true,
+    linkcolor=azulgit,
+    urlcolor=azulgit,
+    citecolor=azulgit
+}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{azulgit}{\small Programadores Por La Paz}}
+\fancyhead[R]{\textcolor{azulgit}{\small Semana 12}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Títulos
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{azulgit}}
+  {\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{azulgit!80!black}}
+  {\thesubsection}{1em}{}
+
+\begin{document}
+
+% Título
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\Huge\bfseries\textcolor{azulgit}{DOCUMENTO DE PRESENTACIÓN}\\[0.5cm]}
+    {\Large\textcolor{azulgit!70!black}{Tarea Semana 12}}\\[1cm]
+    
+    \vspace{1cm}
+    
+    {\Large Reto Final: Petición en 3 Clics}\\[2cm]
+    
+    \vspace{2cm}
+    
+    {\large\textbf{Programa:}}\\
+    {\large Programadores Por La Paz}\\[1.5cm]
+    
+    {\large\textbf{Universidad de Cartagena}}\\[2cm]
+    
+    \vfill
+    
+    {\large\textbf{Estudiante:}}\\
+    {\Large Devin Polanco Romero}\\[1cm]
+    
+    {\large Julio 2026}
+    
+\end{titlepage}
+
+% Índice
+\tableofcontents
+\newpage
+
+% Contenido principal
+\section{Información General}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|>{\bfseries}l|l|}
+\hline
+\textbf{Campo} & \textbf{Detalle} \\
+\hline
+Estudiante & Devin Polanco Romero \\
+\hline
+Programa & Programadores Por La Paz \\
+\hline
+Institución & Universidad de Cartagena \\
+\hline
+Actividad & Tarea Semana 12 - Reto Final \\
+\hline
+Tema & Petición en 3 Clics \\
+\hline
+Fecha & Julio 2026 \\
+\hline
+\end{tabular}
+\caption{Información de la actividad}
+\end{table}
+
+\section{Enlace del Repositorio}
+
+El desarrollo de la actividad fue publicado en el siguiente repositorio de GitHub:
+
+\vspace{0.5cm}
+
+\begin{center}
+\large
+\url{https://github.com/DevCorpSoftwareFactory/Programadores_Para_La_Paz_Semana_12}
+\end{center}
+
+\vspace{0.5cm}
+
+\noindent La carpeta \texttt{semana12} contiene todos los archivos solicitados para la entrega de la actividad.
+
+\section{Objetivo de la Semana}
+
+Integrar todos los componentes trabajados durante el curso en una solución sencilla llamada \textbf{"Petición en 3 Clics"}, permitiendo que una comunidad pueda registrar apoyos a una causa y generar un documento formal.
+
+\section{Desarrollo de la Actividad}
+
+\subsection{Preguntas de Selección Múltiple}
+
+Se respondieron cuatro preguntas sobre el sistema Petición en 3 Clics:
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item \textbf{¿Qué representa el sistema?} \\
+    Respuesta: Una herramienta simple para que una comunidad registre apoyos a una causa y genere una petición formal.
+    
+    \item \textbf{¿Cuál es el propósito del PDF automático?} \\
+    Respuesta: Convertir información registrada en un documento formal que pueda ser compartido o presentado.
+    
+    \item \textbf{¿Por qué minimizar datos personales?} \\
+    Respuesta: Para evitar almacenar información innecesaria o sensible.
+    
+    \item \textbf{¿Qué función cumple n8n o Telegram?} \\
+    Respuesta: Enviar notificaciones automáticas cuando ocurre un evento en el sistema.
+\end{enumerate}
+
+\subsection{Flujo del Sistema}
+
+Se describió el flujo completo del sistema en 5 pasos:
+
+\begin{enumerate}
+    \item Un ciudadano crea una causa.
+    \item La causa queda registrada en la base de datos.
+    \item Otros ciudadanos pueden apoyar la causa.
+    \item El sistema cuenta los apoyos.
+    \item El sistema genera un documento PDF con la petición.
+\end{enumerate}
+
+\subsection{Modelo de Datos}
+
+Se diseñó un modelo con dos entidades:
+
+\begin{description}
+    \item[Causa] Almacena las causas comunitarias con id, título, descripción y fecha.
+    \item[Apoyo] Registra los apoyos de cada usuario con id, causa\_id, nombre y fecha.
+\end{description}
+
+\subsection{Reflexión}
+
+Se desarrolló una reflexión final sobre el aprendizaje del curso, destacando:
+
+\begin{itemize}
+    \item La tecnología tiene sentido cuando sirve a la comunidad
+    \item La organización comunitaria es tan importante como la tecnología
+    \item La seguridad y la privacidad son responsabilidades éticas
+    \item Las herramientas digitales fortalecen la participación democrática
+\end{itemize}
+
+\section{Archivos Entregados}
+
+La carpeta \texttt{semana12} contiene los siguientes archivos:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Archivo} & \textbf{Contenido} \\
+\hline
+preguntas-semana12.txt & Respuestas de selección múltiple \\
+\hline
+flujo-sistema.txt & Flujo del sistema en pasos \\
+\hline
+modelo-datos.txt & Modelo de datos con Causa y Apoyo \\
+\hline
+automatizacion.txt & Automatización con n8n/Telegram \\
+\hline
+reflexion-semana12.txt & Reflexión final del curso \\
+\hline
+\end{tabular}
+\caption{Archivos de la actividad}
+\end{table}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item Se integraron backend, base de datos, generación de documentos y automatización.
+    \item Se diseñó un sistema sencillo que permite registrar apoyos y generar pet formales.
+    \item Se reconoció la importancia de la seguridad y la minimización de datos personales.
+    \item Se completó el curso con una visión integral de tecnología y participación ciudadana.
+\end{itemize}
+
+\section{Referencias}
+
+\begin{itemize}
+    \item Documentación de Node.js: \url{https://nodejs.org/en/docs/}
+    \item Documentación de Express: \url{https://expressjs.com/}
+    \item Documentación de n8n: \url{https://docs.n8n.io/}
+\end{itemize}
+
+\end{document}

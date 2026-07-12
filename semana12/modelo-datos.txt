@@ -1,0 +1,55 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           MODELO DE DATOS - TAREA SEMANA 12                   ║
+║           Programadores Por La Paz                            ║
+║           Reto Final: Petición en 3 Clics                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 ENTIDAD 1: CAUSA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nombre: Causa
+
+Campos principales:
+  → id          : Identificador único de la causa (entero)
+  → titulo      : Nombre de la causa (texto)
+  → descripcion : Detalle de lo que se busca resolver (texto)
+  → fecha       : Fecha de creación (fecha)
+
+Propósito:
+  Guardar las causas comunitarias que serán visibles en la
+  plataforma. Cada causa representa una petición, solicitud o
+  proyecto que la comunidad desea impulsar.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 ENTIDAD 2: APOYO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nombre: Apoyo
+
+Campos principales:
+  → id          : Identificador único del apoyo (entero)
+  → causa_id    : Referencia a la causa apoyada (entero)
+  → nombre      : Nombre del ciudadano que apoya (texto)
+  → fecha       : Fecha del apoyo (fecha)
+
+Propósito:
+  Registrar los apoyos que recibe cada causa para hacer
+  seguimiento a la participación ciudadana. Permite contar
+  cuántas personas han apoyado una causa específica.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 RELACIÓN ENTRE ENTIDADES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Causa (1) ──── (N) Apoyo
+
+  Una Causa puede recibir múltiples Apoyos.
+  Un Apoyo pertenece a una sola Causa.
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 12 - Julio 2026
+═════════════════════════════════════════════════════════════════

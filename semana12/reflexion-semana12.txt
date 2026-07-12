@@ -1,0 +1,56 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           REFLEXIÓN FINAL - TAREA SEMANA 12                   ║
+║           Programadores Por La Paz                            ║
+║           Reto Final: Petición en 3 Clics                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA:                                                    │
+│  ¿Qué aprendiste durante el curso sobre el uso de la          │
+│  tecnología para fortalecer la participación ciudadana y      │
+│  la organización comunitaria?                                 │
+└───────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📝 MI REFLEXIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Durante este curso aprendí que la tecnología tiene un verdadero
+impacto social cuando se diseña pensando en las necesidades de
+la comunidad y no solo en el funcionamiento técnico. Herramientas
+como Node.js, Express y las bases de datos permiten crear
+plataformas que organizan la información, facilitan la
+participación y generan evidencia para la acción colectiva.
+
+También comprendí que la seguridad y la protección de datos son
+responsabilidades éticas, no solo técnicas. Cada vez que se
+guarda información de un ciudadano, se asume el compromiso de
+protegerla, minimizarla y usarla con responsabilidad. La
+automatización con herramientas como n8n y Telegram puede mejorar
+la coordinación, pero debe usarse con criterio para no exponer
+datos sensibles.
+
+Uno de los aprendizajes más valiosos es que la tecnología por sí
+sola no genera cambio social. Es necesario combinarla con
+organización comunitaria, conocimiento de las rutas
+institucionales y compromiso ético. Una plataforma como "Petición
+en 3 Clics" tiene sentido cuando la comunidad la adopta, la
+utiliza y la convierte en un medio para exigir sus derechos de
+manera organizada y transparente.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 APRENDIZAJES CLAVE DEL CURSO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ La tecnología debe estar al servicio de la comunidad
+  ✓ La seguridad y privacidad son responsabilidades éticas
+  ✓ La organización comunitaria es tan importante como el código
+  ✓ La automatización debe ser responsable y no sensible
+  ✓ Las herramientas digitales fortalecen la participación democrática
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 12 - Julio 2026
+═════════════════════════════════════════════════════════════════
